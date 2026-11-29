@@ -31,8 +31,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/mpv-player/mpv.git
-        tag: v0.41.0
-        commit: 41f6a645068483470267271e1d09966ca3b9f413
+        tag: v0.42.0
+        commit: b0841e8c4d156b8403dc1876c4cbd9011eb583f3
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
@@ -43,8 +43,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/libass/libass.git
-            tag: 0.17.4
-            commit: bbb3c7f1570a4a021e52683f3fbdf74fe492ae84
+            tag: 0.17.5
+            commit: 4a05d8127f525943ebf45fdc6497c9e665947f0d
             x-checker-data:
               type: git
               version-scheme: semantic
@@ -56,8 +56,8 @@ modules:
         sources:
           - type: git
             url: https://github.com/haasn/libplacebo.git
-            tag: v7.360.1
-            commit: cee9b076f2c63104ccfd497fa79c39a867293ec4
+            tag: v7.387.0
+            commit: 275f7dea27924cdd34ab2e6c20e448b6bc4fab65
             x-checker-data:
               type: git
               tag-pattern: ^v([\d.]+)$
@@ -74,9 +74,9 @@ modules:
       - type: archive
         only-arches:
           - x86_64
-        url: https://github.com/interstellar-app/interstellar/releases/download/v0.11.4/interstellar-linux-x86_64.tar.gz
+        url: https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-x86_64.tar.gz
         dest: interstellar
-        sha256: 7f5ad995e2b4bf71928db1d841f3322160effd5b08994b9de60b6417a4158689
+        sha256: 7075d986a8a05d85096981964c9185206324a0db414466e651783d4868e0d37b
         strip-components: 0
         x-checker-data:
           is-main-source: true
@@ -88,9 +88,9 @@ modules:
       - type: archive
         only-arches:
           - aarch64
-        url: https://github.com/interstellar-app/interstellar/releases/download/v0.11.4/interstellar-linux-aarch64.tar.gz
+        url: https://github.com/interstellar-app/interstellar/releases/download/v0.12.0/interstellar-linux-aarch64.tar.gz
         dest: interstellar
-        sha256: efa3718aab8eb30da3276c1832154279683ed501a41390b2229760d642aff229
+        sha256: 9738d161f1c8be37c24945f810db8a680a487fcfb31b280a69b55bc102a02c2b
         strip-components: 0
         x-checker-data:
           is-main-source: true
